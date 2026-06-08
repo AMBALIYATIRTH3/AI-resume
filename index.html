@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Resume & Portfolio Builder — Create Professional Resumes Instantly</title>
+  <meta name="description" content="Build stunning professional resumes and portfolio websites in minutes. Multiple templates, AI-powered suggestions, and instant PDF download." />
+  <meta name="keywords" content="resume builder, portfolio generator, AI resume, professional CV, PDF resume" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.2/html2pdf.bundle.min.js" defer></script>
+</head>
+<body>
+  <div id="app-wrapper">
+    <!-- Theme Toggle -->
+    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+      <span class="theme-toggle__icon">🌙</span>
+    </button>
+
+    <!-- Navigation -->
+    <nav id="main-nav" class="main-nav">
+      <div class="nav-container">
+        <a href="#/" class="nav-logo">
+          <span class="nav-logo__icon">✦</span>
+          <span class="nav-logo__text">ResumeAI</span>
+        </a>
+        <div class="nav-links">
+          <a href="#/" class="nav-link" data-route="/">Home</a>
+          <a href="#/builder" class="nav-link" data-route="/builder">Builder</a>
+          <a href="#/preview" class="nav-link" data-route="/preview">Preview</a>
+          <a href="#/portfolio" class="nav-link" data-route="/portfolio">Portfolio</a>
+        </div>
+        <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="mobile-menu">
+      <a href="#/" class="mobile-menu__link" data-route="/">Home</a>
+      <a href="#/builder" class="mobile-menu__link" data-route="/builder">Builder</a>
+      <a href="#/preview" class="mobile-menu__link" data-route="/preview">Preview</a>
+      <a href="#/portfolio" class="mobile-menu__link" data-route="/portfolio">Portfolio</a>
+    </div>
+
+    <!-- Main Content Area -->
+    <main id="app" class="app-content"></main>
+
+    <!-- Toast Container -->
+    <div id="toast-container" class="toast-container"></div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
